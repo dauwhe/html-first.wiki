@@ -46,8 +46,8 @@
 
 ## Question:
 
-The user navigates from `index.html` to the next resource in the publication, `foo.html`.
+The user navigates from `index.html` to the next resource in the publication, `foo.html `.
 
-But if the user again navigates to the next resource in the publication, do they end up at `bar.html` (according to the original manifest on the landing page) or at `baz.html` (according to the manifest of the current page)?
+But if the user again navigates to the next resource in the publication, do they end up at `scylla.html` (according to the original manifest on the landing page) or at `charybdis.html ` (according to the manifest of `foo.html`, the current page)?
 
 Is this an authoring error? If so, how would you know?
