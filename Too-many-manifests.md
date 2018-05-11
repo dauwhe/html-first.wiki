@@ -30,7 +30,7 @@
 ```
 ### manifestB.json
 
-```js
+```json
 {
   "address": "www.example.com/manifests/",
   "reading-order": [
