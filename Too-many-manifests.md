@@ -24,13 +24,13 @@
 
 ### foo.html
 
-```json
+```html
 
 <link rel="publication" href="manifestB.json">
 ```
 ### manifestB.json
 
-```json
+```js
 {
   "address": "www.example.com/manifests/",
   "reading-order": [
