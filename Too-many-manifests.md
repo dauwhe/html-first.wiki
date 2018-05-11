@@ -1,4 +1,4 @@
-# index.html
+### index.html
 
 ```html
 
@@ -6,7 +6,7 @@
 
 ```
 
-# manifestA.json
+### manifestA.json
 
 ```json
 {
@@ -22,13 +22,13 @@
 
 ```
 
-# foo.html
+### foo.html
 
 ```json
 
 <link rel="publication" href="manifestB.json">
 ```
-# manifestB.json
+### manifestB.json
 
 ```json
 {
