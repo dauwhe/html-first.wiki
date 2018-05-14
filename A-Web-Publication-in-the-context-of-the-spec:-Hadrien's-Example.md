@@ -111,6 +111,29 @@ This model offers few affordances, only allowing navigation to the next chapter 
 
 The other link opens the WP in a "viewer" web application. It launches the URL https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/manifest.json&document=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/html/title.html
 
-Which creates a new "reader" page https://hadriengardeur.github.io/webpub-manifest/examples/viewer/ which then loads a particular publication.
+Which creates a new "reader" page https://hadriengardeur.github.io/webpub-manifest/examples/viewer/:
+
+```html
+<body style="margin: 0;">
+  <nav class="publication">
+    <div class="controls" style="display: flex; position: fixed; top: 0px; right: 0px; width: 100%; background-color: rgb(221, 221, 221); height: 2em;">
+      <p id="links" style="flex: 1 1 0%; text-align: center; margin: 0px; padding: 2px">
+        <a rel="start">Start</a>
+      </p>
+      <p style="flex: 1 1 0%; text-align: center; margin: 0px; padding: 2px">
+        <a rel="prev">&lt; Previous</a>&nbsp;&nbsp;<a rel="next">Next &gt;</a>
+      </p>
+    </div>
+  </nav>
+  <main>
+    <iframe style="border:0; width:100%; overflow: hidden;"></iframe> 
+  </main>
+  <script src="../../polyfills/fetch.js"></script>
+  <script src="../../polyfills/urlsearchparams.js"></script>
+  <script src="viewer.js" async></script>
+</body>
+```
+
+Which then loads the publication in the iframe.
 
 This model offers more affordances, including access to the TOC from anywhere. 
