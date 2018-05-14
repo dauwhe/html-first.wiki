@@ -85,7 +85,27 @@ The entry page contains two links, for two different types of reading experience
 
 #### Web Model
 
- One allows reading the publication in a linear fashion by clicking previous/next links, which are part of the content of the publication.
+One allows reading the publication in a linear fashion by clicking previous/next links, which are part of the content of the publication (see `nav class=publication` below). The first link is https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/html/title.html:
+
+```html
+ <main>
+    <div class="galley-rw"><div class="frontmatter-rw BookTitlePage-rw">
+      <div class="title-block-rw">
+        <h1>Moby-Dick</h1>
+        <p class="title-other-rw">or</p>
+        <p class="title-sub-rw">The Whale</p>
+        <p class="title-author-rw">Herman Melville</p></div>
+      </div>
+    </div>
+  </main>
+  <nav class="publication">
+    <a href="toc.html">Table of Contents</a>
+    <span class="right"><a href="copyright.html">Copyright Page -></a></span>
+    <div class="display-mode-test" style="display:none">This is only displayed in standalone mode.</div>
+  </nav>
+```
+
+This model offers few affordances, only allowing navigation to the next chapter by clicking a link that's part of the publication itself.
 
 #### Viewer Model
 
@@ -93,3 +113,4 @@ The other link opens the WP in a "viewer" web application. It launches the URL h
 
 Which creates a new "reader" page https://hadriengardeur.github.io/webpub-manifest/examples/viewer/ which then loads a particular publication.
 
+This model offers more affordances, including access to the TOC from anywhere. 
