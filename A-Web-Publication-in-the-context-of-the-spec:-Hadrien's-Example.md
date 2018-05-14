@@ -14,9 +14,9 @@ default reading order, resource list, and reading progression.
 
 https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/
 
-### Entry Page https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/
+### Entry Page 
 
-server returns https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/title.html
+server returns https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/title.html:
 
 ```html
 …
