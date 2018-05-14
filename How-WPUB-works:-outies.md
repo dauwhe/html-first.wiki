@@ -1,0 +1,69 @@
+### URL
+
+1. URL of "entry page" https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/
+2. URL of publication https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/manifest.json&document=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/html/title.html
+
+### Entry Page https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/
+
+server returns https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/title.html
+
+```html
+…
+<link href="manifest.json" rel="manifest" type="application/webpub+json">
+…
+<main>
+    <div style="text-align:center;">
+        <img src="images/cover.jpg" width="300">
+        <div>
+           <a href="html/title.html">Read now</a>
+        </div>
+        <div>
+           <a href="https://hadriengardeur.github.io/webpub-manifest/examples/viewer/">Read with publication viewer</a>
+        </div>
+    </div>
+  </main>
+```
+
+### Manifest
+
+```json
+{
+  "@context": "http://readium.org/webpub/default.jsonld",
+
+  "metadata": {
+    "@type": "http://schema.org/Book",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "identifier": "https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/",
+    "language": "en",
+    "modified": "2018-02-10T17:00:00Z"
+  },
+
+  "links": [
+    {"rel": "cover", "href": "images/cover.jpg", "type": "image/jpeg", "height": 1253, "width": 797}, 
+    {"rel": "self", "href": "http://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/manifest.json", "type": "application/webpub+json"}
+  ],
+
+  "spine": [
+    {"href": "html/title.html", "type": "text/html", "title": "Title Page"},
+    {"href": "html/copyright.html", "type": "text/html", "title": "Copyright"},
+    {"href": "html/introduction.html", "type": "text/html", "title": "Etymology"},
+    {"href": "html/epigraph.html", "type": "text/html", "title": "Extracts"}, 
+    {"href": "html/c001.html", "type": "text/html", "title": "Chapter 1 - Loomings"}, 
+    {"href": "html/c002.html", "type": "text/html", "title": "Chapter 2 - The Carpet-Bad"}, 
+    {"href": "html/c003.html", "type": "text/html", "title": "Chapter 3 - The Spouter-Inn"}, 
+    {"href": "html/c004.html", "type": "text/html", "title": "Chapter 4 - The Counterpane"}, 
+    {"href": "html/c005.html", "type": "text/html", "title": "Chapter 5 - Breakfast"}, 
+    {"href": "html/c006.html", "type": "text/html", "title": "Chapter 6 - The Street"}
+  ],
+
+  "resources": [
+    {"href": "html/toc.html", "rel": "contents", "type": "text/html", "title": "Table of Contents"}, 
+    {"href": "css/mobydick.css", "type": "text/css"},
+    {"href": "fonts/STIXGeneral.otf", "type": "application/vnd.ms-opentype"},
+    {"href": "fonts/STIXGeneralBol.otf", "type": "application/vnd.ms-opentype"},
+    {"href": "fonts/STIXGeneralBolIta.otf", "type": "application/vnd.ms-opentype"},
+    {"href": "fonts/STIXGeneralItalic.otf", "type": "application/vnd.ms-opentype"}
+  ]
+}
+```
