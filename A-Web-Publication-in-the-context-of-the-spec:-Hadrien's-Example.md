@@ -78,3 +78,18 @@ server returns https://hadriengardeur.github.io/webpub-manifest/examples/MobyDic
   ]
 }
 ```
+
+### Reading Flow
+
+The entry page contains two links, for two different types of reading experiences
+
+#### Web Model
+
+ One allows reading the publication in a linear fashion by clicking previous/next links, which are part of the content of the publication.
+
+#### Viewer Model
+
+The other link opens the WP in a "viewer" web application. It launches the URL https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/manifest.json&document=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/html/title.html
+
+Which creates a new "reader" page https://hadriengardeur.github.io/webpub-manifest/examples/viewer/ which then loads a particular publication.
+
