@@ -134,6 +134,12 @@ Which creates a new "reader" page https://hadriengardeur.github.io/webpub-manife
 </body>
 ```
 
-Which then loads the publication in the iframe.
+…which then loads the publication in the iframe.
 
 This model offers more affordances, including access to the TOC from anywhere. 
+
+## Analysis
+
+1. Both structural information and metadata are encoded in JSON, and available via a link from the entry page.
+2. The viewing app is separate from the publication, and displays publication resources in iframes.
+3. The URL of the publication is distinct from the URL of the publication in the context of the viewing app.
