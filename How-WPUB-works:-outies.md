@@ -1,7 +1,18 @@
+## Requirements for a Web Publication (from the spec)
+
+A web publication must have
+
+1. A URL (the "address" defined in the infoset) which resolves to…
+2.  an HTML page (the "entry page") which contains…
+3. a link to the…
+4. manifest (a serialization of the infoset), which contains 
+default reading order, resource list, and reading progression.
+
+## Example from Hadrien
+
 ### URL
 
-1. URL of "entry page" https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/
-2. URL of publication https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/manifest.json&document=https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/html/title.html
+https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/
 
 ### Entry Page https://hadriengardeur.github.io/webpub-manifest/examples/MobyDick/
 
