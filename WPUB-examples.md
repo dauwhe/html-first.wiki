@@ -112,3 +112,30 @@
 1. No external files needed to process publication structure (in `nav`) or metadata (in `script`)
 2. Good fallback as before
 
+## 5. Single-file publication
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Moby-Dick</title>
+    <script type="application/json">
+      {
+       "address": "www.example.com/moby-dick/",
+       "reading-progression": "ltr",
+       "resources": [
+       "index.html", "style.css"
+         ]
+      }
+   </script>
+  </head>
+  <body>
+    <main>
+     <p>Entire content of publication, such as a journal article</p>
+     …
+  </body>
+</html>
+
+### Analysis
+
+ * no need for external files or reading order
