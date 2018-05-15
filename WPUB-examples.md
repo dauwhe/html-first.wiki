@@ -79,7 +79,7 @@
 ### Analysis
 
 * Good fallback--with no script, all publication primary resources can be accessed with browser
-* nav can serve as serialization of infoset's required reading order
+* nav could serve as serialization of infoset's required reading order, but we could decide otherwise
 * fetch() still required to access publication metadata
 * publication metadata not accessible to search engines without additional scripting
 
@@ -172,10 +172,10 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Moby-Dick</title>
+    <title>Whale Classification in Moby-Dick</title>
     <script type="application/json">
       {
-       "address": "www.example.com/moby-dick/",
+       "address": "www.example.com/Journal/2018/05/classification/",
        "reading-progression": "ltr",
        "resources": [
        "index.html", "style.css"
@@ -195,3 +195,34 @@
 
  * reading order redundant for single-file publication.
  * everything contained in a single resource
+
+
+## Journal
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Journal of Applied Cetology, May 2018</title>
+    <script type="application/json">
+      {
+       "address": "www.example.com/Journal/2018/05/",
+       "reading-progression": "ltr",
+       "resources": [
+       "classification/index.html",  "fin/index.html"
+         ]
+      }
+   </script>
+  </head>
+  <body>
+    <nav role="doc-toc">
+      <ol>
+        <li><a href="classification/index.html">Whale Classification in Moby-Dick</a></li>
+        <li><a href="fin/index.html">The Semiotics of Fins</a></li>
+      </ol>
+    </nav>
+  </body>
+</html>
+```
+### Analysis
+ * nested!
