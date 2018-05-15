@@ -30,6 +30,10 @@
 
 ```
 
+### Analysis
+
+ * Not a realistic example :)
+
 ## 2. Entry page that contains only link to manifest
 
 ```html
@@ -47,7 +51,7 @@
 
 ### Analysis
 
- * no script, no content
+ * scripting required to display content; no fallback. 
  * need to fetch() manifest before doing anything
  * publication metadata expressed in linked file is not available to search engines without additional scripting
 
