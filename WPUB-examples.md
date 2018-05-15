@@ -37,7 +37,7 @@ minimal
 
 ```
 
-## 2. Entry Page has nothing to do with publication
+## 2. Entry page that contains only link to manifest
 
 ```html
 <!DOCTYPE html>
