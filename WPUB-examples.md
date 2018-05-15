@@ -44,7 +44,7 @@ minimal
 <html>
   <head>
     <title></title>
-    <link href=manifest.json rel=publication>
+    <link href="manifest.json" rel="publication">
     <script src="wpub-viewer.js">
   </head>
   <body></body> <!--content comes from script-->
