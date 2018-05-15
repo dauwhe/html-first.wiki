@@ -189,4 +189,5 @@
 
 ### Analysis
 
- * no need for external files or reading order
+ * reading order redundant for single-file publication.
+ * everything contained in a single resource
