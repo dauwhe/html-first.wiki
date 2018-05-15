@@ -57,7 +57,7 @@ minimal
  * no script, no content
  * need to fetch() manifest before doing anything
 
-## Entry Page contains `nav`
+## 3. Entry page contains `nav`
 
 ```html
 <!DOCTYPE html>
@@ -85,7 +85,7 @@ minimal
 3. fetch() still required to access publication metadata
 
 
-## Embedded Manifest + `nav`
+## 3. Embedded manifest + `nav`
 
 ```html
 <!DOCTYPE html>
