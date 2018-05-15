@@ -51,3 +51,70 @@ minimal
 </html>
 
 ```
+
+### Analysis
+
+ * no script, no content
+ * need to fetch() manifest before doing anything
+
+## Entry Page contains `nav`
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Moby-Dick</title>
+    <link rel="publication" src="manifest.json">
+  </head>
+  <body>
+    <nav role="doc-toc">
+      <ol>
+        <li><a href="c001.html">Loomings</a></li>
+        <li><a href="c002.html">The Spouter-Inn</a></li>
+      </ol>
+    </nav>
+  </body>
+</html>
+
+```
+
+### Analysis
+
+1. Good fallback--with no script, all publication primary resources can be accessed with browser
+2. nav can serve as serialization of infoset's required reading order
+
+
+## Embedded Manifest
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Moby-Dick</title>
+    <script type="application/json">
+      {
+       "address": "www.example.com/moby-dick/",
+       "reading-progression": "ltr",
+       "resources": [
+       "index.html", "c001.html", "c002.html", "style.css"
+         ]
+      }
+   </script>
+  </head>
+  <body>
+    <nav role="doc-toc">
+      <ol>
+        <li><a href="c001.html">Loomings</a></li>
+        <li><a href="c002.html">The Spouter-Inn</a></li>
+      </ol>
+    </nav>
+  </body>
+</html>
+
+```
+
+### Analysis
+
+1. No external files needed to process publication structure (in `nav`) or metadata (in `script`)
+2. Good fallback as before
+
