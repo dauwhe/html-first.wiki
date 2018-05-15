@@ -78,7 +78,7 @@
 3. fetch() still required to access publication metadata
 
 
-## 3. Embedded manifest + `nav`
+## 4. Embedded manifest + `nav`
 
 ```html
 <!DOCTYPE html>
