@@ -113,7 +113,7 @@
 		"@type": "AggregateRating",
 		"reviewCount": "0"
 	},
-	"bookFormat": "EBook/e0",
+	"bookFormat": "EBook/wpub",
 	"copyrightHolder": {
 		"@type": "Organization",
 		"name": "Harper & Row"
