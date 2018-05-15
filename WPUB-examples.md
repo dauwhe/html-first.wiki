@@ -62,7 +62,7 @@
 <html>
   <head>
     <title>Moby-Dick</title>
-    <link rel="publication" src="manifest.json">
+    <link rel="publication" src="manifest.json"> <!-- manifest could contain reading order -->
   </head>
   <body>
     <nav role="doc-toc">
