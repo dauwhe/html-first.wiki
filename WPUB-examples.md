@@ -78,14 +78,14 @@
 3. fetch() still required to access publication metadata
 
 
-## 4. Embedded manifest + `nav`
+## 4. Embedded manifest + `nav` (showing extended metadata)
 
 ```html
 <!DOCTYPE html>
 <html>
   <head>
     <title>Moby-Dick</title>
-    <script type="application/json+ld">
+    <script type="application/ld+json">
       {
 	"@context": "http://schema.org",
 	"@type": "Book",
