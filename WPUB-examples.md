@@ -1,13 +1,6 @@
 ## 1. Minimal WPUB based on today's spec
 
-### Folder structure:
-```
-minimal
-  index.html
-  manifest.json
-```
-
-### Content of index.html
+### Entry page
 
 ```html
 <!DOCTYPE html>
@@ -21,7 +14,7 @@ minimal
 </html>
 ```
 
-### Content of manifest.json
+### manifest.json
 
 ```json
 {
