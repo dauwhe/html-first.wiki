@@ -49,6 +49,7 @@
 
  * no script, no content
  * need to fetch() manifest before doing anything
+ * publication metadata expressed in linked file is not available to search engines
 
 ## 3. Entry page contains `nav`
 
@@ -73,9 +74,10 @@
 
 ### Analysis
 
-1. Good fallback--with no script, all publication primary resources can be accessed with browser
-2. nav can serve as serialization of infoset's required reading order
-3. fetch() still required to access publication metadata
+* Good fallback--with no script, all publication primary resources can be accessed with browser
+* nav can serve as serialization of infoset's required reading order
+* fetch() still required to access publication metadata
+* publication metadata not accessible to search engines
 
 
 ## 4. Embedded manifest + `nav` (showing extended metadata)
@@ -156,8 +158,9 @@
 
 ### Analysis
 
-1. No external files needed to process publication structure (in `nav`) or metadata (in `script`)
-2. Good fallback as before
+ * No external files needed to process publication structure (in `nav`) or metadata (in `script`)
+ * Good fallback as before
+ * publication metadata readable by search engines
 
 ## 5. Single-file publication
 
