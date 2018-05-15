@@ -82,9 +82,10 @@ minimal
 
 1. Good fallback--with no script, all publication primary resources can be accessed with browser
 2. nav can serve as serialization of infoset's required reading order
+3. fetch() still required to access publication metadata
 
 
-## Embedded Manifest
+## Embedded Manifest + `nav`
 
 ```html
 <!DOCTYPE html>
