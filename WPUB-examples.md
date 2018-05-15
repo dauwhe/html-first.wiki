@@ -166,7 +166,7 @@
  * Good fallback as before
  * publication metadata readable by search engines even without script
 
-## 5. Single-file publication
+## 5. Journal article (single-file publication)
 
 ```html
 <!DOCTYPE html>
@@ -184,9 +184,10 @@
    </script>
   </head>
   <body>
-    <main>
+    <article>
      <p>Entire content of publication, such as a journal article</p>
      …
+   </article>
   </body>
 </html>
 ```
@@ -197,7 +198,7 @@
  * everything contained in a single resource
 
 
-## Journal
+## Journal Issue (containing journal articles)
 
 ```html
 <!DOCTYPE html>
