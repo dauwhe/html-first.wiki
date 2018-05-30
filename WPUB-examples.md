@@ -24,7 +24,7 @@
   ],
   "reading-progression": "ltr",
   "resources": [
-    "index.html", "manifest.json"
+    "index.html"
   ]
 }
 
