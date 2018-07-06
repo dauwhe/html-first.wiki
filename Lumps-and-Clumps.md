@@ -24,3 +24,68 @@ So we have two models—the tangled web, with browsers and URLs and links and ev
 * * *
 
 So here we are today, trying to make web publications, trying to reconcile islands and tangles, trying to make lumps from webs, or webs from lumps. No wonder it's hard.
+
+* * *
+
+So what are web publications for? Why are we standardizing them? No one expects every web site to be structured the same way. 
+
+Macmillan's Rachel Comerford often asks the most important question: what problem are we trying to solve? As publishers and book people, what problem are we trying to solve with web publications?
+
+I can identify lots of problems with EPUB that are worth solving:
+
+ - lack of interoperability
+ - can't reliably use JS, interactivity, forms
+ - poor typography
+ - only a subset of what you can do on web
+ - no control over UI, or reading system UI can interfere with content
+ - giant margins everywhere
+ - reading system gets analytics, but publisher/author doesn't
+ - IT DOESN'T JUST WORK
+ - annoying to create or edit
+ 
+These problems have three fundamental sources. First, EPUB reading systems are sometimes based on home-made or out of date rendering engines (cough, ADE, cough). Second, in order to provide acceptable reading experiences, they dramatically alter the book content to enable pagination, personalization, etc. Third, 
+
+
+ 
+
+ 
+
+I can think of several possible reasons:
+
+1. we expect browsers to natively implement all the features of reading systems, if only they had a spec to work from that didn't involve XML.
+
+2. we expect someone to build browser extensions to implement the features of reading systems, and get people to use them
+
+3. we want to standardize some sort of data model, so that lots of people will write scripts and frameworks that provide reading system functionality
+
+
+But I think what people are actually thinking is this:
+
+1. People will author web publications, and send them to someone else.
+
+
+The Publishing Working Group is writing a spec that essentially takes a lot of descriptive information about a publication and puts it in a JSON file. This is almost exactly how EPUB works—a bunch of descriptive information about a publication put into an external file, the only difference being it's an XML file.  and making the zipping-up part optional.
+
+
+
+The key point in all of the above is WE ARE NOT EXTENDING THE CAPABILITIES OF THE WEB.
+
+Nothing is stopping anyone from putting publications on the web. They're out there. I think some of them have a bad user experience, but they're out there. The publishing working group has been working very hard for a very long time without creating any new tools, any new features.
+
+So what would extend the capabilities of the web?
+
+1. remembering state/scroll position across devices. we see companies live and die because of sync. Why should that not be simple and built-in?
+
+2. URLs to iframes. Nearly every attempt at putting publications online involves iframes. But you can't share a link to an iframe without a lot of complexity.
+
+3. opt into reading mode/better personalization in browsers
+
+4. SuperDOM... define a collection of document objects that can represent a publication, a site, an app; allows metadata for the collection, methods to navigate between members of the collection, etc.
+
+5. Native pagination. Much of the pain in the EPUB world is caused by polyfilling pagination with CSS multicol. 
+
+
+
+
+
+With EPUB, the content creator (aka publisher) has no control over the user experience. With the web, the content creator controls the entire user experience. Who controls the user experience with web publications?
