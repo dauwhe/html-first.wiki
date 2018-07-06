@@ -43,12 +43,12 @@ I can identify lots of problems with EPUB that are worth solving:
  - IT DOESN'T JUST WORK
  - annoying to create or edit
  
-These problems have three fundamental sources. First, EPUB reading systems are sometimes based on home-made or out of date rendering engines (cough, ADE, cough). Second, in order to provide acceptable reading experiences, they dramatically alter the book content to enable pagination, personalization, etc. Third, 
+These problems have two fundamental sources. First, EPUB reading systems are sometimes based on home-made or out of date rendering engines (cough, ADE, cough). Second, in order to provide acceptable reading experiences, they dramatically alter the book content to enable pagination, personalization, etc. 
 
+(I think there are other reasons, which I forget at the moment)
 
  
-
- 
+But the Publishing Working Group is writing a spec that essentially takes a lot of descriptive information about a publication and puts it in a JSON file. This is almost exactly how EPUB works—a bunch of descriptive information about a publication put into an external file, the only difference being it's an XML file. This doesn't really address most of the problems listed above. So why are we doing this??
 
 I can think of several possible reasons:
 
@@ -64,11 +64,9 @@ But I think what people are actually thinking is this:
 1. People will author web publications, and send them to someone else.
 
 
-The Publishing Working Group is writing a spec that essentially takes a lot of descriptive information about a publication and puts it in a JSON file. This is almost exactly how EPUB works—a bunch of descriptive information about a publication put into an external file, the only difference being it's an XML file.  and making the zipping-up part optional.
+This is just recreating the ebook ecosystem with JSON instead of XML.
 
-
-
-The key point in all of the above is WE ARE NOT EXTENDING THE CAPABILITIES OF THE WEB.
+**The key point in all of the above is WE ARE NOT EXTENDING THE CAPABILITIES OF THE WEB.**
 
 Nothing is stopping anyone from putting publications on the web. They're out there. I think some of them have a bad user experience, but they're out there. The publishing working group has been working very hard for a very long time without creating any new tools, any new features.
 
@@ -84,8 +82,4 @@ So what would extend the capabilities of the web?
 
 5. Native pagination. Much of the pain in the EPUB world is caused by polyfilling pagination with CSS multicol. 
 
-
-
-
-
-With EPUB, the content creator (aka publisher) has no control over the user experience. With the web, the content creator controls the entire user experience. Who controls the user experience with web publications?
+So why don't we solve real problems, instead of reserializing epub?
