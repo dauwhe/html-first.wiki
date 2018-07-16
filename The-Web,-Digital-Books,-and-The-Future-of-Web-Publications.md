@@ -2,84 +2,64 @@ In the beginning was the web.
 
 You didn't need much. Just some content, expressed in HTML. A server. A URL, so someone could find the content. And a browser, so someone else could read the content.
 
-The browser provided a window to your content, and a few simple tools--bookmarks, a back button. But everything else was up to you. 
+The browser provided a window to your content, and a few simple tools, like bookmarks and a back button. But everything else was up to you. 
 
-And people made a million things, things no one expected they could do. Did tim think that his document-sharing system at CERN would one day lead to the Space Jam website?
+And people made a million things, things no one expected. Could Tim Berners-Lee imagine that his document-sharing system at CERN would one day lead to the Space Jam website?
 
-the web became words and pictures and programs; anything you could think of that could be expressed in HTML and CSS and JS. 
+The web became words and pictures and programs; anything you could think of that could be expressed in HTML and CSS and JS. 
 
 ***
 
-Before the beginning there were books. Books were words and pictures, and so naturally people put books on the web. But they were kind of ugly, and kind of hard to read. The web seemed really good at short things, where you read a paragraph or ten, a poem or a story or an article. But it felt harder to read the same thing for hours or days, when you need to remember your place or don't want to be distracted by a million other thing.
+Before the beginning there were books. Books were words and pictures, and so naturally people put books on the web. But they were often ugly, and often hard to read. The web seemed really good at short things, where you read a paragraph or five, a poem or a story or an article. But it felt harder to read the same thing for hours or days, when you need to remember your place or don't want to be distracted by a million other thing.
 
+Around the time of "Space Jam" people were thinking about what electronic books might look like. Note that they were called 'ebooks' instead of 'web books' or something. ebooks were digital, but they also inherited the "thingness" of books—something you make, sell, buy, borrow, own. A website is a clump of web pages, loosely or tightly tangled both within itself and with other websites. A book is just a blob, a lump, an island—discrete, bounded, bundled.
 
-Around the time of "Space Jam" people were thinking about what electronic books might look like. Note that we called them 'ebooks' instead of 'web books' or something. ebooks were digital, but they also inherited the "thingness" of books—something you make, sell, buy, borrow, own. A website is a clump of web pages, loosely or tightly tangled both within itself and with other websites, a tangled web we weave together. A book is just a lump, or maybe a book is an island, discrete, bounded, bundled.
+Electronic books were a discrete bundle of digital files. XML was the thing back then, so the bundling was done with XML, describing how all the pieces fit together into a whole. The pieces were HTML, but that hardly mattered. The book wasn't part of that tangled world wide web, and you weren't expected to read it with a browser. There was no URL, and the server belonged to someone else.
 
-And so electronic books were a discrete bundle of digital files. XML was the thing back then, so the "bones" of the book were XML, describing how all the pieces fit together into a whole. The pieces were HTML, but that hardly mattered. The book wasn't part of the tangled world wide web, and you weren't expected to read it with a browser. There was no URL, and the server belonged to someone else.
+***
 
-Printed books give you those words and pictures, but you don't need anything else to read them. Human beings aren't digital natives, no matter what the marketers say, so we need tools to read digital content. Web pages had browsers, but these new ebooks had something different—the reading system. The reading system kept track of your books, remembered where you were, gave you a way to turn pages and make bookmarks. The reading system took responsibility for everything but the words and pictures. 
+Printed books were also made of words and pictures, but you didn't need anything else to read them. A print book is content and user interface all at once. Human beings aren't digital natives, no matter what the marketers say, and so need tools to read digital content. Web pages had browsers, but these new ebooks had something different, something more—the reading system. The reading system kept track of your books, remembered where you were, gave you a way to turn pages and make bookmarks. The reading system took responsibility for everything but the words and pictures. 
 
 So we have two models—the tangled web, with browsers and URLs and links and everyone doing whatever they want, and ebooks, with discrete content, reading systems and little control over anything but the words and pictures themselves.
 
-* * *
+***
 
-So here we are today, trying to make web publications, trying to reconcile islands and tangles, trying to make lumps from webs, or webs from lumps. No wonder it's hard.
+Publishing at W3C was formed with the goal of making publications "first-class citizens" of the web. The Publishing Working Group (PWG) is trying to design and specify "web publications," and therefore attempting to reconcile these two models, the web and the blob. 
 
-* * *
+But wait—aren't there already publications on the web? Absolutely. People have been putting publications on the web since the beginning. So why do we need this new spec? Macmillan's Rachel Comerford often asks an important question: what problem are we trying to solve? As publishers and book people, what problems are we trying to solve with web publications (WP)? 
 
-So what are web publications for? Why are we standardizing them? No one expects every web site to be structured the same way. 
+What everyone seems to want is publications without reading systems. And *that* sounds a lot like the web.
 
-Macmillan's Rachel Comerford often asks the most important question: what problem are we trying to solve? As publishers and book people, what problem are we trying to solve with web publications?
+But what the PWG is actually writing seems to be a world with reading systems. The WP spec essentially takes a lot of descriptive and structural information about a publication and puts it in a JSON file. This is almost exactly how EPUB works—a bunch of descriptive information about a publication put into an external file, the only difference being it's an XML file, and the zipping-up part might be optional. But what will interpret that JSON file, who will provide the user interface? 
 
-I can identify lots of problems with EPUB that are worth solving:
+The PWG hopes that the browsers will decide to implement most of the features of EPUB reading systems natively in the browser, with a model that looks almost exactly like EPUB. But I don't know how likely that is. Two browser vendors already support EPUB as-is. Apple makes a standalone EPUB reading system, and Microsoft Edge supports EPUB directly. Multiple browser vendors have warned against providing a monolithic spec, but rather suggest we find ways to extend the web platform itself in ways that might be beneficial for publications as websites. 
 
- - lack of interoperability
- - can't reliably use JS, interactivity, forms
- - poor typography
- - only a subset of what you can do on web
- - no control over UI, or reading system UI can interfere with content
- - giant margins everywhere
- - reading system gets analytics, but publisher/author doesn't
- - IT DOESN'T JUST WORK
- - annoying to create or edit
- 
-These problems have two fundamental sources. First, EPUB reading systems are sometimes based on home-made or out of date rendering engines (cough, ADE, cough). Second, in order to provide acceptable reading experiences, they dramatically alter the book content to enable pagination, personalization, etc. 
+**Who is responsible for the user interface?** That's the key question. With the web it's the content creator/site owner/web developer. With EPUB it's the reading system. Do we expect that the user interface for web publications will be the responsibility of the browser? This seems like a step in the wrong direction, a step towards less diversity, less experimentation, less choice. Two browsers control 90% of the mobile market. And why do publishers want to abdicate this responsibility?
 
-(I think there are other reasons, which I forget at the moment)
+So the goal of WP is to create something exactly like EPUB, except in JSON, and it would work in reading systems but our whole goal is for it to work in browsers, even though browsers have told us they're not going to do that? And this design is driven by existing implementors of EPUB, who plan to implement WP in the same codebase, because the heart of WP is really only a data structure to make their app easier to code?
 
- 
-But the Publishing Working Group is writing a spec that essentially takes a lot of descriptive information about a publication and puts it in a JSON file. This is almost exactly how EPUB works—a bunch of descriptive information about a publication put into an external file, the only difference being it's an XML file. This doesn't really address most of the problems listed above. So why are we doing this??
-
-I can think of several possible reasons:
-
-1. we expect browsers to natively implement all the features of reading systems, if only they had a spec to work from that didn't involve XML.
-
-2. we expect someone to build browser extensions to implement the features of reading systems, and get people to use them
-
-3. we want to standardize some sort of data model, so that lots of people will write scripts and frameworks that provide reading system functionality
+But that's not the worst thing. The worst thing is that **none of this extends the capabilities of the web**. Literally nothing we've talked about in PWG can't be done today with scripting. 
 
 
-But I think what people are actually thinking is this:
+What should be done?
 
-1. People will author web publications, and send them to someone else.
+First, we should stop work on WP. It's too soon to write a web publications spec. The working group has never had a shared vision, or enthusiastic consensus. We don't need more working drafts, we need more experimentation, more incubation. We need to look at what's out there, try stuff, see what works. We need working code. 
+
+Second, we should decouple EPUB 4 from Web Publications. There is a natural path to evolve EPUB 4 towards the web—jettisoning some of the unimplemented features, moving towards the HTML serialization of HTML5, etc. That work can happen in parallel with WP. 
+
+Finally, we should drive things which actually would extend the capabilities of the web. Here are just a few things that would make it much easier to make your own publications:
 
 
-This is just recreating the ebook ecosystem with JSON instead of XML.
+1. Remembering state/scroll position across devices. Companies live and die because of sync. Why should that not be simple and built-in?
 
-**The key point in all of the above is WE ARE NOT EXTENDING THE CAPABILITIES OF THE WEB.**
+2. URLs to iframes. Nearly every attempt at putting publications online involves iframes. But it's impossible to share a link to an iframe without a lot of complexity.
 
-Nothing is stopping anyone from putting publications on the web. They're out there. I think some of them have a bad user experience, but they're out there. The publishing working group has been working very hard for a very long time without creating any new tools, any new features.
+3. Opt into reading mode/better personalization in browsers
 
-So what would extend the capabilities of the web?
+4. The SuperDOM: define a collection of document objects that can represent a publication, a site, an app; which allows metadata for the collection, methods to navigate between members of the collection, etc. This is useful far beyond publications. 
 
-1. remembering state/scroll position across devices. we see companies live and die because of sync. Why should that not be simple and built-in?
+5. Native pagination. Much of the pain in the EPUB world is caused by polyfilling pagination with CSS multicol.
 
-2. URLs to iframes. Nearly every attempt at putting publications online involves iframes. But you can't share a link to an iframe without a lot of complexity.
+Let's make a better web for all, and then use it for our books.
 
-3. opt into reading mode/better personalization in browsers
 
-4. SuperDOM... define a collection of document objects that can represent a publication, a site, an app; allows metadata for the collection, methods to navigate between members of the collection, etc.
-
-5. Native pagination. Much of the pain in the EPUB world is caused by polyfilling pagination with CSS multicol. 
-
-So why don't we solve real problems, instead of reserializing epub?
