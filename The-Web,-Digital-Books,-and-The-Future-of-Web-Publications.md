@@ -54,7 +54,7 @@ Finally, we should drive things which actually would extend the capabilities of 
 
 2. URLs to iframes. Nearly every attempt at putting publications online involves iframes. But it's impossible to share a link to an iframe without a lot of complexity.
 
-3. Opt into reading mode/better personalization in browsers
+3. Allow pages to opt in to reading mode. Browsers do need better options for personalization. 
 
 4. The SuperDOM: define a collection of document objects that can represent a publication, a site, an app; which allows metadata for the collection, methods to navigate between members of the collection, etc. This is useful far beyond publications. 
 
