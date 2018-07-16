@@ -34,12 +34,15 @@ But what the PWG is actually writing seems to be a world with reading systems. T
 
 The PWG hopes that the browsers will decide to implement most of the features of EPUB reading systems natively in the browser, with a model that looks almost exactly like EPUB. But I don't know how likely that is. Two browser vendors already support EPUB as-is. Apple makes a standalone EPUB reading system, and Microsoft Edge supports EPUB directly. Multiple browser vendors have warned against providing a monolithic spec, but rather suggest we find ways to extend the web platform itself in ways that might be beneficial for publications as websites. 
 
-**Who is responsible for the user interface?** That's the key question. With the web it's the content creator/site owner/web developer. With EPUB it's the reading system. Do we expect that the user interface for web publications will be the responsibility of the browser? This seems like a step in the wrong direction, a step towards less diversity, less experimentation, less choice. Two browsers control 90% of the mobile market. And why do publishers want to abdicate this responsibility?
+***
+
+*Who is responsible for the user interface?* That's the key question. With the web it's the content creator/site owner/web developer. With EPUB it's the reading system. Do we expect that the user interface for web publications will be the responsibility of the browser? This seems like a step in the wrong direction, a step towards less diversity, less experimentation, less choice. Two browsers control 90% of the mobile market. And why do publishers want to abdicate this responsibility?
 
 So the goal of WP is to create something exactly like EPUB, except in JSON, and it would work in reading systems but our whole goal is for it to work in browsers, even though browsers have told us they're not going to do that? And this design is driven by existing implementors of EPUB, who plan to implement WP in the same codebase, because the heart of WP is really only a data structure to make their app easier to code?
 
 But that's not the worst thing. The worst thing is that **none of this extends the capabilities of the web**. Literally nothing we've talked about in PWG can't be done today with scripting. 
 
+***
 
 What should be done?
 
