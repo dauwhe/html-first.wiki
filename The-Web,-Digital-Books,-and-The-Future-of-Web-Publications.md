@@ -26,24 +26,22 @@ So we have two models—the tangled web, with browsers and URLs and links and ev
 
 Publishing at W3C was formed with the goal of making publications "first-class citizens" of the web. The Publishing Working Group (PWG) is trying to design and specify "web publications" (WP), and therefore attempting to reconcile these two models, the web and the blob. 
 
-But wait—aren't there already publications on the web? Absolutely. People have been putting publications on the web since the beginning. So why do we need this new spec? Macmillan's Rachel Comerford often asks an important question: what problem are we trying to solve? As publishers and book people, what problems are we trying to solve with web publications? The consensus answer is that the problem is reading systems—everyone wants web publications without reading systems. That sounds a lot like the web. 
+But wait—aren't there already publications on the web? Absolutely. People have been putting publications on the web since the beginning. So why do we need this new spec? Macmillan's Rachel Comerford often asks an important question: what problem are we trying to solve? As publishers and book people, what problems are we trying to solve with web publications? The consensus answer is that the problem is reading systems—everyone wants web publications without reading systems. 
 
+***
 
-
-But the spec the PWG is actually writing seems to be designed for reading systems. The WP spec essentially takes a lot of descriptive and structural information about a publication and puts it in a JSON file. This is almost exactly how EPUB works: a bunch of descriptive and structural information about a publication put into an external file, the only difference being it's an XML file. But who will interpret that JSON file, who will provide the user interface? 
+But the spec the PWG is actually writing is designed for reading systems. The WP spec essentially takes a lot of descriptive and structural information about a publication and puts it in a JSON file. This is almost exactly how EPUB works: a bunch of descriptive and structural information about a publication put into an external file, the only difference being it's an XML file. But who will interpret that JSON file, who will provide the user interface? 
 
 *Who will provide the user interface?* That's the key question. With the web it's the content creator, the site owner, the web developer. With EPUB it's the reading system. Do we expect that the user interface for web publications will be the responsibility of the browser? 
 
-The PWG hopes that the browsers will decide to implement most of the features of EPUB reading systems natively in the browser, with a model that looks almost exactly like EPUB. But I don't know how likely that is. Two browser vendors already support EPUB as-is. Apple makes a standalone EPUB reading system, and Microsoft Edge supports EPUB directly. Multiple browser vendors have warned against providing a monolithic spec, but rather suggest we find ways to extend the web platform itself in ways that might be beneficial for publications as websites. 
+The PWG hopes that browsers will decide to implement most of the features of EPUB reading systems natively, with a model that looks almost exactly like EPUB. But I don't know how likely that is. Two browser vendors already support EPUB as-is.  Apple makes a standalone EPUB reading system, and Microsoft Edge supports EPUB directly. Multiple browser vendors have warned against a monolithic spec, suggesting that propose small extensions to the web platform itself in ways that might be beneficial for publications as websites. No browser vendors are actively participiating in the PWG. 
 
-This seems like a step in the wrong direction, a step towards less diversity, less experimentation, less choice. Two browsers control 90% of the mobile market. And why do publishers want to abdicate this responsibility? Why do they want to avoid tailoring the reading experience for the content? 
+Do we even want browsers to define the UI for web publications? This seems like a step in the wrong direction, a step towards less diversity, less experimentation, less choice. Why do publishers want to abdicate this responsibility? Why do they want to avoid tailoring the reading experience for the content?
+
+We want to be part of the web, but we are not acting like it. The web provides tools to build things, not the finished product. We are ignoring the [Extensible Web Manifesto](https://extensiblewebmanifesto.org). We are trying to standardize high-level features, rather than building low-level capabilities. We are trying to do [early-stage design](https://infrequently.org/2018/06/effective-standards-work-part-1-the-lay-of-the-land/) in a Working Group. We are not paving the cowpaths—we haven't even agreed on whether to buy some cows. 
 
 
-
-
-So the goal of WP is to create something exactly like EPUB, except in JSON, and it would work in reading systems but our whole goal is for it to work in browsers, even though browsers have told us they're not going to do that? And this design is driven by existing implementors of EPUB, who plan to implement WP in the same codebase, because the heart of WP is really only a data structure to make their apps easier to code?
-
-But that's not the worst thing. The worst thing is that **none of this extends the capabilities of the web**. Literally nothing we've talked about in PWG can't be done today with scripting. 
+But that's not the worst thing. The worst thing is that **none of this extends the capabilities of the web**. Literally nothing we've talked about in PWG can't be done today with scripting. Nothing is stopping us from making all the web publications we want. 
 
 ***
 
@@ -53,7 +51,7 @@ First, we should stop work on WP. It's too soon to write a web publications spec
 
 Second, we should decouple EPUB 4 from Web Publications. There is a natural path to evolve EPUB 4 towards the web—eliminating unimplemented features, moving towards the HTML serialization of HTML5, etc. That work can happen in parallel with WP.
 
-Finally, we should work on things which actually would extend the capabilities of the web. Here are just a few things that would make it much easier to make your own web publications. 
+Finally, we should work on things which actually would truly extend the capabilities of the web. Here are just a few things that would make it much easier to make your own web publications. 
 
 1. Remembering state/scroll position across devices. Companies live and die because of sync. Why should that not be simple and built-in?
 
