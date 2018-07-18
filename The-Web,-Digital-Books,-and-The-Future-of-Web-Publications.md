@@ -10,15 +10,15 @@ The web became words and pictures and programs; anything you could think of that
 
 ***
 
-Before the beginning there were books. Books were words and pictures, and so naturally people put books on the web. But they were often ugly, and often hard to read. The web seemed really good at short things, where you read a paragraph or five, a poem or a story or an article. But it felt harder to read the same thing for hours or days, when you need to remember your place or don't want to be distracted by a million other thing.
+Before the beginning there were books. Books were words and pictures, and so naturally people put books on the web. But they were often ugly, and often hard to read. The web seemed really good for small bits of content, where you read a paragraph or five, a poem or a story or an article. But it felt harder to read the same thing for hours or days, when you need to remember your place or don't want to be distracted by a million other thing.
 
 Around the time of "Space Jam" people were thinking about what electronic books might look like. Note that they were called 'ebooks' instead of 'web books' or something. ebooks were digital, but they also inherited the "thingness" of books—something you make, sell, buy, borrow, own. A website is a clump of web pages, loosely or tightly tangled both within itself and with other websites. A book is just a blob, a lump, an island—discrete, bounded, bundled.
 
-Electronic books were a discrete bundle of digital files. XML was the thing back then, so the bundling was done with XML, describing how all the pieces fit together into a whole. The pieces were HTML, but that hardly mattered. The HTML wasn't part of that tangled world wide web, and you weren't expected to read it with a browser. There was no URL, and the server belonged to someone else.
+Electronic books are a discrete bundle of digital files. XML was the thing back then, so the bundling was done with XML, describing how all the pieces fit together into a whole. The pieces are HTML, but that hardly mattered. The HTML isn't part of that tangled world wide web, and you aren't expected to read it with a browser. There is no URL, and the server belongs to someone else.
 
 ***
 
-Printed books were also made of words and pictures, but you didn't need anything else to read them. A print book is content and user interface all at once. Human beings aren't digital natives, no matter what the marketers say, and so need tools to read digital content. Web pages had browsers, but these new ebooks had something different, something more—the reading system. The reading system kept track of your books, remembered where you were, gave you a way to turn pages and make bookmarks. The reading system took responsibility for everything but the words and pictures. 
+Printed books are also made of words and pictures, but you don't need anything else to read them. A print book is content and user interface all at once. Human beings aren't digital natives, no matter what the marketers say, and so need tools to read digital content. Web pages had browsers, but these new ebooks had something different, something more—the reading system. The reading system kept track of your books, remembered where you were, gave you a way to turn pages and make bookmarks. The reading system took responsibility for everything but the words and pictures. 
 
 So we have two models—the tangled web, with browsers and URLs and links and everyone doing whatever they want, and ebooks, with a blob of content, reading systems and little control over anything but the words and pictures themselves.
 
