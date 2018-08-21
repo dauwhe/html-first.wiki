@@ -1,10 +1,12 @@
 ### In the beginning was the web. 
 
+In the beginning was the web. 
+
 You didn't need much. Some content, expressed in HTML. A server. A URL, so someone could find the content. And a browser, so someone else could read the content.
 
 The browser provided a window to your content, and a few simple tools, like bookmarks and a back button. But everything else was up to you.
 
-And people made a million things, things no one expected. Could Tim Berners-Lee have imagined that his document-sharing system at CERN would one day lead to the Space Jam website?
+And people made a million things, things no one expected. Could Tim Berners-Lee have imagined that his document-sharing system at CERN would one day lead to the [Space Jam](https://www.warnerbros.com/archive/spacejam/movie/jam.html) website?
 
 The web became words and pictures and programs; anything you could think of that could be expressed in HTML, CSS, and JS. 
 
@@ -12,11 +14,11 @@ The web became words and pictures and programs; anything you could think of that
 
 Before the beginning there were books. Books were words and pictures, and so naturally people put books on the web. But they were often ugly, and often hard to read. The web seemed really good for small bits of content, where you read a paragraph or five, a poem or a story or an article. But it felt harder to read the same thing for hours or days, when you need to remember your place or don't want to be distracted by a million other thing.
 
-Around the time of "Space Jam" people were thinking about what electronic books might look like. Note that they were called 'ebooks' instead of 'web books' or something. ebooks were digital, but they also inherited the "thingness" of books—something you make, sell, buy, borrow, own. A website is a clump of web pages, loosely or tightly tangled both within itself and with other websites. A book is just a blob, a lump, an island—discrete, bounded, bundled.
+Around the time of “Space Jam” people were thinking about what electronic books might look like. Note that they were called 'ebooks' instead of 'web books' or something. Ebooks were digital, but they also inherited the “thingness” of books—something you make, sell, buy, borrow, own. A website is a clump of web pages, loosely or tightly tangled both within itself and with other websites. A book is just a blob, a lump, an island—discrete, bounded, bundled.
 
-Electronic books are a discrete bundle of digital files. XML was the thing back then, so the bundling was done with XML, describing how all the pieces fit together into a whole. The pieces are HTML, but that hardly mattered. The HTML isn't part of that tangled world wide web, and you aren't expected to read it with a browser. There is no URL, and the server belongs to someone else.
+Electronic books are a discrete bundle of digital files. XML was the thing back then, so the bundling was done with XML, describing how all the pieces fit together into a whole. The pieces are HTML, but that hardly mattered. The HTML isn’t part of that tangled world wide web, and you are’'t expected to read it with a browser. There is no URL, and the server belongs to someone else.
 
-***
+### Interfaces
 
 Printed books are also made of words and pictures, but you don't need anything else to read them. A print book is content and user interface all at once. Human beings aren't digital natives, no matter what the marketers say, and so need tools to read digital content. Web pages had browsers, but these new ebooks had something different, something more—the reading system. The reading system kept track of your books, remembered where you were, gave you a way to turn pages and make bookmarks. The reading system took responsibility for everything but the words and pictures. 
 
@@ -24,11 +26,11 @@ So we have two models—the tangled web, with browsers and URLs and links and ev
 
 ### Publishing @ W3C
 
-Publishing at W3C was formed with the goal of making publications "first-class citizens" of the web. The Publishing Working Group (PWG) is trying to design and specify "web publications" (WP), and therefore attempting to reconcile these two models, the web and the blob. 
+Publishing at W3C was formed with the goal of making publications “first-class citizens” of the web. The Publishing Working Group (PWG) is trying to design and specify “web publications” (WP), and therefore attempting to reconcile these two models, the web and the blob. 
 
-But wait—aren't there already publications on the web? Absolutely. People have been putting publications on the web since the beginning. So why do we need this new spec? Macmillan's Rachel Comerford often asks an important question: what problem are we trying to solve? As publishers and book people, what problems are we trying to solve with web publications? The consensus answer is that the problem is reading systems—everyone wants web publications without reading systems. 
+But wait—aren’t there already publications on the web? Absolutely. People have been putting publications on the web since the beginning. So why do we need this new spec? Macmillan's Rachel Comerford often asks an important question: what problem are we trying to solve? As publishers and book people, what problems are we trying to solve with web publications? The consensus answer is that the problem is reading systems—everyone wants web publications without reading systems. 
 
-***
+### Browsers and Reading Systems
 
 But the spec the PWG is actually writing is designed for reading systems. The WP spec essentially takes a lot of descriptive and structural information about a publication and puts it in a JSON file. This is almost exactly how EPUB works: a bunch of descriptive and structural information about a publication put into an external file, the only difference being it's an XML file. But who will interpret that JSON file, who will provide the user interface? 
 
