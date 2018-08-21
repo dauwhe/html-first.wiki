@@ -32,9 +32,9 @@ But wait—aren’t there already publications on the web? Absolutely. People ha
 
 ### Browsers and Reading Systems
 
-But the spec the PWG is actually writing is designed for reading systems. The WP spec essentially takes a lot of descriptive and structural information about a publication and puts it in a JSON file. This is almost exactly how EPUB works: a bunch of descriptive and structural information about a publication put into an external file, the only difference being it's an XML file. But who will interpret that JSON file, who will provide the user interface? 
+But the spec the PWG is actually writing is designed for reading systems. The WP spec essentially takes a lot of descriptive and structural information about a publication and puts it in a JSON file. This is almost exactly how EPUB works: a bunch of descriptive and structural information about a publication put into an external file, the only difference being it’s an XML file. But who will interpret that JSON file, who will provide the user interface? 
 
-*Who will provide the user interface?* That's the key question. With the web it's the content creator, the site owner, the web developer. With EPUB it's the reading system. Do we expect that the user interface for web publications will be the responsibility of the browser? 
+*Who will provide the user interface?* That’s the key question. With the web it's the content creator, the site owner, the web developer. With EPUB it's the reading system. Do we expect that the user interface for web publications will be the responsibility of the browser? 
 
 The PWG hopes that browsers will decide to implement most of the features of EPUB reading systems natively, with a model that looks almost exactly like EPUB. But I don't know how likely that is. Two browser vendors already support EPUB as-is.  Apple makes a standalone EPUB reading system, and Microsoft Edge supports EPUB directly. Multiple browser vendors have warned against a monolithic spec, suggesting that propose small extensions to the web platform itself in ways that might be beneficial for publications as websites. No browser vendors are actively participiating in the PWG. 
 
@@ -57,12 +57,13 @@ Finally, we should work on things which actually would truly extend the capabili
 
 1. Remembering state/scroll position across devices. Companies live and die because of sync. Why should that not be simple and built-in?
 
-2. URLs to iframes. Nearly every attempt at putting publications online involves iframes. But it's impossible to share a link to an iframe without a lot of complexity.
+2. Browsers should provide better options to personalize web content. Most browsers have reading modes, which often provide controls for font and font size. Could web pages opt-in to reading mode? The concept of user stylesheets addressed an actual need, but in a way that was far too complex for almost any user. 
 
-3. Opt into reading mode/better personalization in browsers
+3. Native pagination. Much of the pain in the EPUB world is caused by polyfilling pagination with CSS multicol. Much work has been done in the CSS Working Group to properly specify pagination, but interest from browsers has been limited so far. 
 
-4. The SuperDOM: define a collection of document objects that can represent a publication, a site, an app; which allows metadata for the collection, methods to navigate between members of the collection, etc. This is useful far beyond publications. 
+4. The SuperDOM: define a collection of document objects that can represent a multi-file publication, a site, an app; which allows metadata for the collection, methods to navigate between members of the collection, etc. This is useful far beyond publications. 
 
-5. Native pagination. Much of the pain in the EPUB world is caused by polyfilling pagination with CSS multicol.
+5. URLs to iframes. Nearly every attempt at putting multi-file publications online involves iframes. But it’s impossible to share a link to an iframe without a lot of complexity.
+
 
 Instead of writing EPUB in JSON, and fundamentally changing nothing, let's make a better web for all, and then use it for our publications. 
