@@ -1,4 +1,4 @@
-In the beginning was the web. 
+### In the beginning was the web. 
 
 You didn't need much. Some content, expressed in HTML. A server. A URL, so someone could find the content. And a browser, so someone else could read the content.
 
@@ -8,7 +8,7 @@ And people made a million things, things no one expected. Could Tim Berners-Lee 
 
 The web became words and pictures and programs; anything you could think of that could be expressed in HTML, CSS, and JS. 
 
-***
+### Books
 
 Before the beginning there were books. Books were words and pictures, and so naturally people put books on the web. But they were often ugly, and often hard to read. The web seemed really good for small bits of content, where you read a paragraph or five, a poem or a story or an article. But it felt harder to read the same thing for hours or days, when you need to remember your place or don't want to be distracted by a million other thing.
 
@@ -22,7 +22,7 @@ Printed books are also made of words and pictures, but you don't need anything e
 
 So we have two models—the tangled web, with browsers and URLs and links and everyone doing whatever they want, and ebooks, with a blob of content, reading systems and little control over anything but the words and pictures themselves.
 
-***
+### Publishing @ W3C
 
 Publishing at W3C was formed with the goal of making publications "first-class citizens" of the web. The Publishing Working Group (PWG) is trying to design and specify "web publications" (WP), and therefore attempting to reconcile these two models, the web and the blob. 
 
@@ -45,7 +45,7 @@ But that's not the worst thing. The worst thing is that **none of this extends t
 
 ***
 
-What should be done?
+### What should be done?
 
 First, we should stop work on WP. It's too soon to write a web publications spec. The working group has never had a shared vision or enthusiastic consensus. We don't need working drafts, we need incubation and experimentation. We need to look at what's out there, try stuff, see what works. Rewriting EPUB does not help bring the web to its full potential.
 
