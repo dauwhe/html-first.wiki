@@ -34,7 +34,9 @@ But wait—aren’t there already publications on the web? Absolutely. People ha
 
 But the spec the PWG is actually writing is designed for reading systems. The WP spec essentially takes a lot of descriptive and structural information about a publication and puts it in a JSON file. This is almost exactly how EPUB works: a bunch of descriptive and structural information about a publication put into an external file, the only difference being it’s an XML file. But who will interpret that JSON file, who will provide the user interface? 
 
-*Who will provide the user interface?* That’s the key question. With the web it's the content creator, the site owner, the web developer. With EPUB it's the reading system. Do we expect that the user interface for web publications will be the responsibility of the browser? 
+*Who will provide the user interface?* That’s the key question. We forget how much browsers provide a user interface for web sites, with bookmarks, back buttons, the URL bar, etc. Beyond that, the content creator decides how you interact with a web site. They are responsible for navigation, search, and everything else. 
+
+With EPUB, the reading system provides the user interface. EPUB authors create an HTML `nav` file, which is processed by the reading system and displayed to the end user in a different form. EPUB reading systems provide interfaces for moving forwards and backwards through publications. 
 
 The PWG hopes that browsers will decide to implement most of the features of EPUB reading systems natively, with a model that looks almost exactly like EPUB. But I don't know how likely that is. Two browser vendors already support EPUB as-is.  Apple makes a standalone EPUB reading system, and Microsoft Edge supports EPUB directly. Multiple browser vendors have warned against a monolithic spec, suggesting that propose small extensions to the web platform itself in ways that might be beneficial for publications as websites. No browser vendors are actively participiating in the PWG. 
 
