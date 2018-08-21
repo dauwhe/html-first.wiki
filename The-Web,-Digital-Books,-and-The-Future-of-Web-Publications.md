@@ -38,22 +38,19 @@ But the spec the PWG is actually writing is designed for reading systems. The WP
 
 With EPUB, the reading system provides the user interface. EPUB authors create an HTML `nav` file, which is processed by the reading system and displayed to the end user in a different form. EPUB reading systems provide interfaces for moving forwards and backwards through publications. 
 
-The PWG hopes that browsers will decide to implement most of the features of EPUB reading systems natively, with a model that looks almost exactly like EPUB. But I don't know how likely that is. Two browser vendors already support EPUB as-is.  Apple makes a standalone EPUB reading system, and Microsoft Edge supports EPUB directly. Multiple browser vendors have warned against a monolithic spec, suggesting that propose small extensions to the web platform itself in ways that might be beneficial for publications as websites. No browser vendors are actively participiating in the PWG. 
-
-Do we even want browsers to define the UI for web publications? This seems like a step in the wrong direction, a step towards less diversity, less experimentation, less choice. Why do publishers want to abdicate this responsibility? Why do they want to avoid tailoring the reading experience for the content?
+The PWG hopes that browsers will decide to implement most of the features of EPUB reading systems natively, with a model that looks almost exactly like EPUB. But I don’t know how likely that is. No browser vendors are actively participiating in the working group. Multiple browser vendors have warned against a monolithic web publications spec, suggesting that we propose more granular extensions to the web platform itself in ways that might be beneficial for publications as websites. 
 
 We want to be part of the web, but we are not acting like it. The web provides tools to build things, not the finished product. We are ignoring the [Extensible Web Manifesto](https://extensiblewebmanifesto.org). We are trying to standardize high-level features, rather than building low-level capabilities. We are trying to do [early-stage design](https://infrequently.org/2018/06/effective-standards-work-part-1-the-lay-of-the-land/) in a Working Group. We are not paving the cowpaths—we haven't even agreed on whether to buy some cows. 
 
+### Making the Web Better
 
-But that's not the worst thing. The worst thing is that **none of this extends the capabilities of the web**. Literally nothing we've talked about in PWG can't be done today with scripting. Nothing is stopping us from making all the web publications we want. 
-
-***
+But that's not the worst thing. The worst thing is that **none of this expands the capabilities of the web**. Literally nothing we've talked about in PWG can't be done today with scripting (and sometimes even without!). Nothing is stopping us from making all the web publications we want. 
 
 ### What should be done?
 
 First, we should stop work on WP. It's too soon to write a web publications spec. The working group has never had a shared vision or enthusiastic consensus. We don't need working drafts, we need incubation and experimentation. We need to look at what's out there, try stuff, see what works. Rewriting EPUB does not help bring the web to its full potential.
 
-Second, we should decouple EPUB 4 from Web Publications. There is a natural path to evolve EPUB 4 towards the web—eliminating unimplemented features, moving towards the HTML serialization of HTML5, etc. That work can happen in parallel with WP.
+Second, we should decouple EPUB 4 from Web Publications. There is a natural path to evolve EPUB 4 towards the web—eliminating unimplemented features, moving towards the HTML serialization of HTML5, etc. That work can happen in parallel with WP. 
 
 Finally, we should work on things which actually would truly extend the capabilities of the web. Here are just a few things that would make it much easier to make your own web publications. 
 
